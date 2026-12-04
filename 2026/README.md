@@ -4,9 +4,10 @@ I'm using this year to practice Rust. Each day lives in its own binary under [ru
 
 | Day | Source | Part 1 | Part 2 |
 | --- | --- | --- | --- |
-| 01 | [day01.rs](rust/src/bin/day01.rs) | Code present | |
+| 01 | [day01.rs](rust/src/bin/day01.rs) | Complete | Complete |
 | 02 | [day02.rs](rust/src/bin/day02.rs) | Code present | Code present |
 | 03 | [day03.rs](rust/src/bin/day03.rs) | Sample tests | Sample tests |
+| 04 | [day04.rs](rust/src/bin/day04.rs) | Complete | Complete |
 
 ## Run a day
 
